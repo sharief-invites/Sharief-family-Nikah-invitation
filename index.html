@@ -1,0 +1,1879 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Walima &amp; Nikah Invitation — Sharief Family</title>
+
+  <!-- Open Graph / WhatsApp Link Preview Tags -->
+  <meta name="description" content="With the blessings of Almighty Allah, the Sharief Family cordially invites you to the Walima of Mohammed Ikram &amp; Lubaba and Nikah of Mohammed Baghdad &amp; Zarina on Friday, 25 December 2026 in Nagpur." />
+  <meta property="og:title" content="Walima &amp; Nikah Invitation — Sharief Family" />
+  <meta property="og:description" content="Friday, 25 December 2026 · Nagpur, Maharashtra · Tap the seal to open your wedding invitation." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f1eedd" />
+
+  <!-- Tailwind CSS CDN for Responsive Mobile-First Layout & Spacing -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Editorial Wedding Typography: Amiri (Arabic), Great Vibes (Script), Cormorant Garamond (Serif), Montserrat (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================================
+       CREAM (#f1eedd) & MAUVE (#bb96a0) LIGHT EDITORIAL THEME TOKENS
+       ========================================================================= */
+    :root {
+      --cream: #f1eedd;
+      --cream-light: #faf8f0;
+      --cream-card: rgba(252, 250, 243, 0.86);
+      --mauve: #bb96a0;
+      --mauve-soft: #d7bcc4;
+      --mauve-tint: rgba(246, 236, 238, 0.86);
+      --mauve-deep: #7a5260;
+      --mauve-dark: #4d2f3a;
+      --ink: #3c232d;
+      --ink-muted: #6c4d58;
+      --gold-warm: #b99976;
+      --border-soft: rgba(187, 150, 160, 0.42);
+      --shadow-card: 0 16px 40px rgba(77, 47, 58, 0.08), 0 2px 10px rgba(187, 150, 160, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      background-color: #f1eedd;
+      color: var(--ink);
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    body.locked {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    .font-arabic { font-family: 'Amiri', serif; }
+    .font-script { font-family: 'Great Vibes', cursive; }
+    .font-serif-ed { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-ui { font-family: 'Montserrat', sans-serif; }
+
+    /* =========================================================================
+       LAYER A: CONTINUOUS SCROLL-REACTIVE SILK WASH & AMBIENT HALOS
+       ========================================================================= */
+    #bg-wash-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 16% 18%, rgba(187, 150, 160, 0.22) 0%, transparent 50%),
+        radial-gradient(circle at 86% 78%, rgba(185, 153, 118, 0.16) 0%, transparent 52%);
+    }
+
+    .ambient-halo {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(72px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.48;
+      will-change: transform, opacity;
+    }
+
+    .halo-1 {
+      width: 340px;
+      height: 340px;
+      top: -80px;
+      right: -90px;
+      background: radial-gradient(circle, rgba(187, 150, 160, 0.56), transparent 72%);
+      animation: haloFloatA 17s ease-in-out infinite alternate;
+    }
+
+    .halo-2 {
+      width: 350px;
+      height: 350px;
+      bottom: 8%;
+      left: -105px;
+      background: radial-gradient(circle, rgba(215, 188, 196, 0.54), transparent 72%);
+      animation: haloFloatB 21s ease-in-out infinite alternate;
+    }
+
+    @keyframes haloFloatA {
+      0%   { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-38px, 44px, 0) scale(1.12); }
+    }
+
+    @keyframes haloFloatB {
+      0%   { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(42px, -38px, 0) scale(1.10); }
+    }
+
+    /* =========================================================================
+       LAYER B & C: HIGH-DPI LIVE CANVAS & FOIL-STAMPED PARALLAX SVG ORNAMENTS
+       ========================================================================= */
+    #live-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    #ornament-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .parallax-ornament {
+      position: absolute;
+      will-change: transform;
+      opacity: 0.34;
+      color: var(--mauve-deep);
+      filter: drop-shadow(0 2px 6px rgba(187, 150, 160, 0.22));
+    }
+
+    .orn-medallion-1 { top: 7%;  left: -46px;  width: 146px; height: 146px; }
+    .orn-wreath-1    { top: 23%; right: -26px; width: 130px; height: 184px; opacity: 0.30; }
+    .orn-medallion-2 { top: 50%; left: -50px;  width: 160px; height: 160px; opacity: 0.28; }
+    .orn-frame-1     { top: 44%; right: -34px; width: 118px; height: 158px; opacity: 0.26; }
+    .orn-wreath-2    { top: 74%; left: -24px;  width: 128px; height: 176px; opacity: 0.30; }
+    .orn-medallion-3 { top: 83%; right: -44px; width: 150px; height: 150px; opacity: 0.30; }
+
+    /* =========================================================================
+       BULLETPROOF 3-PHASE ZERO-OVERLAP ENVELOPE SPLASH SCREEN
+       ========================================================================= */
+    #envelope-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: radial-gradient(circle at 50% 34%, #faf8f0 0%, #f1eedd 60%, #e7dce0 100%);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.85s ease;
+    }
+
+    #envelope-overlay.dissolving {
+      opacity: 0;
+      transform: scale(1.03);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    #envelope-overlay.opening-ui .env-chrome {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .envelope-stage {
+      position: relative;
+      width: min(90vw, 372px);
+      height: 248px;
+      perspective: 1100px;
+      cursor: pointer;
+    }
+
+    .env-body-group {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.65s ease;
+    }
+
+    .env-back {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(155deg, #f9f6ec 0%, #ede4dc 100%);
+      border-radius: 14px;
+      border: 1px solid rgba(187, 150, 160, 0.52);
+      box-shadow: 0 24px 54px rgba(77, 47, 58, 0.16), 0 6px 16px rgba(187, 150, 160, 0.22);
+      overflow: hidden;
+    }
+
+    .env-back::after {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border-radius: 10px;
+      background: linear-gradient(180deg, rgba(187, 150, 160, 0.20) 0%, rgba(241, 238, 221, 0.15) 55%);
+      pointer-events: none;
+    }
+
+    .env-pocket {
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      pointer-events: none;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .env-pocket::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #f4eee2 0%, #eae0da 100%);
+      clip-path: polygon(0 0, 50% 56%, 0 100%);
+    }
+
+    .env-pocket::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(225deg, #f4eee2 0%, #e8ded8 100%);
+      clip-path: polygon(100% 0, 50% 56%, 100% 100%);
+    }
+
+    .env-bottom-fold {
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      pointer-events: none;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .env-bottom-fold::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, #efe7de 0%, #e5d8dc 100%);
+      clip-path: polygon(0 100%, 50% 48%, 100% 100%);
+    }
+
+    /* Preview Card (Starts tucked inside at z-index: 3, elevates unobstructed to z-index: 20 in Phase 3) */
+    .env-letter {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      top: 14px;
+      height: 218px;
+      background: linear-gradient(180deg, #fcfaf4 0%, #f5ecee 100%);
+      border-radius: 12px;
+      border: 1px solid rgba(187, 150, 160, 0.55);
+      box-shadow: 0 8px 24px rgba(77, 47, 58, 0.10);
+      z-index: 3;
+      opacity: 0.96;
+      transform: translateY(4px) scale(0.96);
+      transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.72s ease,
+                  opacity 0.45s ease;
+    }
+
+    .env-letter::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(185, 153, 118, 0.48);
+      border-radius: 8px;
+      pointer-events: none;
+    }
+
+    /* Top Triangular Flap (Opens at 0ms, drops cleanly to z-index: 1 & opacity: 0 at 300ms) */
+    .env-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 58%;
+      z-index: 10;
+      transform-origin: top center;
+      transform: rotateX(0deg);
+      opacity: 1;
+      transition: transform 0.40s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.26s ease;
+      filter: drop-shadow(0 6px 12px rgba(77, 47, 58, 0.13));
+    }
+
+    .env-flap-shape {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, #faf7ee 0%, #ece1e4 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      border-top-left-radius: 14px;
+      border-top-right-radius: 14px;
+    }
+
+    /* Glossy Mauve Wax Seal */
+    .wax-seal {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(1);
+      width: 82px;
+      height: 82px;
+      border-radius: 9999px;
+      z-index: 14;
+      background: radial-gradient(circle at 32% 28%, #dcb9c3 0%, #bb96a0 45%, #8b606e 86%, #684350 100%);
+      box-shadow:
+        0 12px 26px rgba(77, 47, 58, 0.34),
+        0 0 0 3px rgba(252, 250, 243, 0.78),
+        0 0 0 5px rgba(185, 153, 118, 0.55),
+        inset 0 2px 4px rgba(255, 250, 245, 0.55),
+        inset 0 -4px 8px rgba(60, 35, 45, 0.45);
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.34s ease;
+      animation: sealPulse 2.8s ease-in-out infinite;
+    }
+
+    .wax-seal::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border-radius: 9999px;
+      border: 1px dashed rgba(250, 248, 240, 0.65);
+    }
+
+    @keyframes sealPulse {
+      0%, 100% {
+        box-shadow:
+          0 12px 26px rgba(77, 47, 58, 0.32),
+          0 0 0 3px rgba(252, 250, 243, 0.78),
+          0 0 0 5px rgba(185, 153, 118, 0.55),
+          0 0 0 5px rgba(187, 150, 160, 0.42);
+      }
+      50% {
+        box-shadow:
+          0 14px 30px rgba(77, 47, 58, 0.38),
+          0 0 0 3px rgba(252, 250, 243, 0.85),
+          0 0 0 5px rgba(185, 153, 118, 0.65),
+          0 0 0 16px rgba(187, 150, 160, 0);
+      }
+    }
+
+    /* PHASE 1 (0ms): Seal disappears & top flap opens upward */
+    .envelope-stage.phase-1 .wax-seal {
+      transform: translate(-50%, -50%) scale(0.72);
+      opacity: 0;
+      animation: none;
+      pointer-events: none;
+    }
+
+    .envelope-stage.phase-1 .env-flap {
+      transform: rotateX(178deg);
+    }
+
+    /* PHASE 2 (300ms): Flap drops behind all layers & fades completely out */
+    .envelope-stage.phase-2-flap .env-flap {
+      z-index: 1;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* PHASE 3 (360ms): Preview card elevates cleanly in front (z-index: 20) unobstructed */
+    .envelope-stage.phase-3-card .env-letter {
+      z-index: 20;
+      opacity: 1;
+      transform: translateY(-28px) scale(1.05);
+      box-shadow: 0 26px 56px rgba(77, 47, 58, 0.20), 0 6px 18px rgba(187, 150, 160, 0.25);
+    }
+
+    .envelope-stage.phase-3-card .env-body-group {
+      transform: translateY(36px);
+      opacity: 0.38;
+    }
+
+    /* =========================================================================
+       EQUALIZER ANIMATION, FROSTED EDITORIAL CARDS & REVEALS
+       ========================================================================= */
+    .eq-bars i {
+      display: block;
+      width: 2.2px;
+      background: #faf8f0;
+      border-radius: 2px;
+      height: 4px;
+      transition: height 0.2s ease;
+    }
+
+    .music-playing .eq-bars i:nth-child(1) { animation: eqAnim 0.85s ease-in-out infinite 0.0s; }
+    .music-playing .eq-bars i:nth-child(2) { animation: eqAnim 0.72s ease-in-out infinite 0.2s; }
+    .music-playing .eq-bars i:nth-child(3) { animation: eqAnim 0.94s ease-in-out infinite 0.1s; }
+    .music-playing .eq-bars i:nth-child(4) { animation: eqAnim 0.78s ease-in-out infinite 0.3s; }
+
+    @keyframes eqAnim {
+      0%, 100% { height: 3px; }
+      50%      { height: 12px; }
+    }
+
+    .editorial-card {
+      position: relative;
+      background: var(--cream-card);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-card);
+    }
+
+    .editorial-card::before {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border: 1px solid rgba(185, 153, 118, 0.38);
+      border-radius: 15px;
+      pointer-events: none;
+    }
+
+    .editorial-card-mauve {
+      background: linear-gradient(168deg, rgba(250, 245, 245, 0.90) 0%, rgba(244, 233, 236, 0.88) 100%);
+      border-color: rgba(187, 150, 160, 0.56);
+    }
+
+    .corner-accent {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-color: var(--mauve);
+      border-style: solid;
+      pointer-events: none;
+    }
+    .ca-tl { top: 14px; left: 14px; border-width: 1.5px 0 0 1.5px; border-top-left-radius: 4px; }
+    .ca-tr { top: 14px; right: 14px; border-width: 1.5px 1.5px 0 0; border-top-right-radius: 4px; }
+    .ca-bl { bottom: 14px; left: 14px; border-width: 0 0 1.5px 1.5px; border-bottom-left-radius: 4px; }
+    .ca-br { bottom: 14px; right: 14px; border-width: 0 1.5px 1.5px 0; border-bottom-right-radius: 4px; }
+
+    .ornate-line {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(187, 150, 160, 0.75), transparent);
+    }
+
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-item.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .btn-mauve-primary {
+      background: linear-gradient(135deg, #986c7a 0%, #7a5260 100%);
+      color: #faf8f0;
+      box-shadow: 0 8px 20px rgba(122, 82, 96, 0.25);
+    }
+
+    .nav-tab.active {
+      background: linear-gradient(135deg, #986c7a 0%, #7a5260 100%);
+      color: #faf8f0;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(122, 82, 96, 0.26);
+    }
+
+    @media print {
+      #envelope-overlay, #top-controls, #bottom-nav, #live-canvas, #ornament-layer, .no-print {
+        display: none !important;
+      }
+      body { background: #ffffff !important; }
+    }
+  </style>
+</head>
+<body class="locked antialiased selection:bg-[#bb96a0]/30 selection:text-[#4d2f3a]">
+
+  <!-- =========================================================================
+       LAYER A: CONTINUOUS SCROLL-REACTIVE CREAM & MAUVE WASH + AMBIENT HALOS
+       ========================================================================= -->
+  <div id="bg-wash-layer"></div>
+  <div class="ambient-halo halo-1" id="halo-1"></div>
+  <div class="ambient-halo halo-2" id="halo-2"></div>
+
+  <!-- =========================================================================
+       LAYER B: HIGH-DPI MOROCCAN QUATREFOIL LATTICE, SILK THREADS & PETALS
+       ========================================================================= -->
+  <canvas id="live-canvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================================
+       LAYER C: 6 BESPOKE FOIL-STAMPED PARALLAX SVG ORNAMENTS
+       ========================================================================= -->
+  <div id="ornament-layer" aria-hidden="true">
+    <!-- 8-Fold Geometric Medallion 1 -->
+    <svg class="parallax-ornament orn-medallion-1" data-speed="0.14" data-rot="0.06" viewBox="0 0 120 120" fill="none">
+      <g stroke="currentColor" stroke-width="0.9">
+        <rect x="24" y="24" width="72" height="72" rx="4" />
+        <rect x="24" y="24" width="72" height="72" rx="4" transform="rotate(45 60 60)" />
+        <circle cx="60" cy="60" r="46" stroke-dasharray="3 4" />
+        <circle cx="60" cy="60" r="24" />
+        <circle cx="60" cy="60" r="6" fill="currentColor" opacity="0.35" />
+      </g>
+    </svg>
+
+    <!-- Jasmine Wreath Botanical Sprig 1 -->
+    <svg class="parallax-ornament orn-wreath-1" data-speed="-0.12" data-rot="-0.03" viewBox="0 0 120 180" fill="none">
+      <g stroke="currentColor" stroke-width="1" stroke-linecap="round">
+        <path d="M96 12 C62 48, 48 112, 74 168" />
+        <path d="M72 44 C52 38, 44 50, 66 56" />
+        <path d="M62 76 C36 68, 30 84, 58 88" />
+        <path d="M58 110 C34 106, 32 122, 60 122" />
+        <path d="M65 140 C86 130, 96 144, 70 150" />
+        <circle cx="48" cy="36" r="2.2" fill="currentColor" />
+        <circle cx="34" cy="96" r="2" fill="currentColor" />
+      </g>
+    </svg>
+
+    <!-- 8-Fold Geometric Medallion 2 -->
+    <svg class="parallax-ornament orn-medallion-2" data-speed="0.16" data-rot="-0.05" viewBox="0 0 120 120" fill="none">
+      <g stroke="currentColor" stroke-width="0.85">
+        <polygon points="60,8 73,47 112,60 73,73 60,112 47,73 8,60 47,47" />
+        <circle cx="60" cy="60" r="34" />
+        <circle cx="60" cy="60" r="52" stroke-dasharray="2 5" />
+      </g>
+    </svg>
+
+    <!-- Diamond Filigree Frame -->
+    <svg class="parallax-ornament orn-frame-1" data-speed="-0.15" data-rot="0.04" viewBox="0 0 110 150" fill="none">
+      <g stroke="currentColor" stroke-width="0.9">
+        <path d="M55 12 L96 75 L55 138 L14 75 Z" />
+        <path d="M55 24 L86 75 L55 126 L24 75 Z" stroke-dasharray="3 3" />
+        <circle cx="55" cy="75" r="14" />
+      </g>
+    </svg>
+
+    <!-- Jasmine Wreath Botanical Sprig 2 -->
+    <svg class="parallax-ornament orn-wreath-2" data-speed="0.11" data-rot="0.02" viewBox="0 0 120 180" fill="none">
+      <g stroke="currentColor" stroke-width="1" stroke-linecap="round">
+        <path d="M26 14 C58 54, 68 114, 42 168" />
+        <path d="M48 48 C72 40, 78 56, 52 60" />
+        <path d="M58 84 C84 78, 88 94, 58 96" />
+        <path d="M54 120 C78 116, 78 132, 50 132" />
+        <circle cx="78" cy="68" r="2.2" fill="currentColor" />
+      </g>
+    </svg>
+
+    <!-- 8-Fold Geometric Medallion 3 -->
+    <svg class="parallax-ornament orn-medallion-3" data-speed="-0.13" data-rot="0.06" viewBox="0 0 120 120" fill="none">
+      <g stroke="currentColor" stroke-width="0.9">
+        <rect x="26" y="26" width="68" height="68" rx="6" />
+        <rect x="26" y="26" width="68" height="68" rx="6" transform="rotate(45 60 60)" />
+        <circle cx="60" cy="60" r="48" stroke-dasharray="2 4" />
+        <circle cx="60" cy="60" r="18" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- =========================================================================
+       FULLSCREEN ENVELOPE SPLASH SCREEN (3-PHASE ZERO-OVERLAP REVEAL)
+       ========================================================================= -->
+  <div id="envelope-overlay" class="flex flex-col items-center justify-center px-5 py-6">
+    <div class="env-chrome font-ui text-[10px] font-semibold tracking-[0.28em] uppercase text-[#7a5260] mb-6 text-center transition-opacity duration-300">
+      ✦ Sharief Family Cordially Invites You ✦
+    </div>
+
+    <div class="envelope-stage" id="envelope-stage" role="button" tabindex="0" aria-label="Tap seal to open wedding invitation">
+      <!-- Inner Preview Card: Cleanly elevates to z-index: 20 unobstructed in Phase 3 -->
+      <div class="env-letter flex flex-col items-center justify-center px-4 py-4 text-center">
+        <div class="font-arabic text-[20px] text-[#4d2f3a] leading-snug mb-1">بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ</div>
+        <div class="font-ui text-[8.5px] font-semibold tracking-[0.24em] uppercase text-[#7a5260] mb-1">Walima &amp; Nikah Ceremony</div>
+        <div class="font-script text-[32px] text-[#4d2f3a] leading-tight">Sharief Family</div>
+        <div class="text-[12.5px] font-medium text-[#7a5260] mt-1">Ikram &amp; Lubaba · Baghdad &amp; Zarina</div>
+        <div class="text-[12.5px] italic text-[#6c4d58] mt-0.5">Friday, 25 December 2026 · Nagpur</div>
+      </div>
+
+      <!-- Envelope Pocket & Back Body -->
+      <div class="env-body-group">
+        <div class="env-back"></div>
+        <div class="env-pocket"></div>
+        <div class="env-bottom-fold"></div>
+        <div class="absolute bottom-3.5 inset-x-0 text-center z-[7] text-[13px] italic tracking-wider text-[#7a5260]">
+          ✦ Walima &amp; Nikah Invitation ✦
+        </div>
+      </div>
+
+      <!-- Top Flap (Opens at 0ms, drops behind & fades at 300ms) -->
+      <div class="env-flap">
+        <div class="env-flap-shape"></div>
+      </div>
+
+      <!-- Glossy Mauve Wax Seal -->
+      <div class="wax-seal flex items-center justify-center">
+        <span class="font-serif-ed text-[28px] font-semibold tracking-wider text-[#fcfaf4] drop-shadow">S</span>
+      </div>
+    </div>
+
+    <button id="open-btn" type="button" class="env-chrome mt-7 px-7 py-3 rounded-full border border-[#7a5260]/45 bg-[#fcfaf3]/90 text-[#4d2f3a] font-ui text-[11px] font-semibold tracking-[0.22em] uppercase shadow-md active:scale-95 transition-all duration-300">
+      ✦ Tap Seal To Open ✦
+    </button>
+
+    <div class="env-chrome mt-4 font-ui text-[10.5px] font-medium tracking-[0.22em] uppercase text-[#6c4d58] text-center transition-opacity duration-300">
+      Friday, 25 December 2026 · Nagpur
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       FLOATING TOP-RIGHT CONTROLS (FULLSCREEN + MUSIC EQUALIZER PILL)
+       ========================================================================= -->
+  <div id="top-controls" class="fixed top-3.5 right-3.5 z-[60] flex items-center gap-2 opacity-0 -translate-y-2.5 pointer-events-none transition-all duration-500">
+    <button id="fullscreen-btn" type="button" aria-label="Toggle Fullscreen" class="w-9 h-9 rounded-full btn-mauve-primary border border-[#faf8f0]/30 flex items-center justify-center active:scale-95 transition-transform">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+      </svg>
+    </button>
+    <button id="music-btn" type="button" aria-label="Toggle Background Music" class="h-9 px-3.5 rounded-full btn-mauve-primary border border-[#faf8f0]/30 flex items-center gap-2 font-ui text-[10px] font-semibold tracking-[0.14em] uppercase active:scale-95 transition-transform">
+      <span class="eq-bars flex items-end gap-[2.5px] h-3" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span id="music-label">PLAY</span>
+    </button>
+  </div>
+
+  <!-- =========================================================================
+       MAIN SCROLLABLE INVITATION CONTENT
+       ========================================================================= -->
+  <main id="main-content" class="relative z-10 w-full max-w-[470px] mx-auto px-4 pt-16 pb-28 opacity-0 translate-y-5 transition-all duration-700">
+
+    <!-- ==================== SECTION 1: INVITATION (INTRO) ==================== -->
+    <section id="sec-invitation" class="scroll-mt-6 mb-6">
+      <!-- Intro Card 1: Bismillah, Dua & I&L Crest -->
+      <div class="editorial-card reveal-item rounded-[22px] px-6 py-8 text-center mb-4 overflow-hidden">
+        <span class="corner-accent ca-tl"></span>
+        <span class="corner-accent ca-tr"></span>
+        <span class="corner-accent ca-bl"></span>
+        <span class="corner-accent ca-br"></span>
+
+        <div class="font-arabic text-[31px] sm:text-[34px] leading-relaxed text-[#4d2f3a] mb-1.5">
+          بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ
+        </div>
+        <p class="text-[15.5px] italic text-[#6c4d58] mb-4">
+          In the Name of Allah, The Most Beneficent, The Most Merciful
+        </p>
+
+        <div class="flex items-center justify-center gap-3 w-3/4 mx-auto my-4 text-[#b99976] text-xs">
+          <span class="ornate-line flex-1"></span>
+          <span>✦</span>
+          <span class="ornate-line flex-1"></span>
+        </div>
+
+        <p class="text-[17.5px] leading-relaxed italic text-[#3c232d] max-w-[340px] mx-auto">
+          May Allah Bless This Marriage With Love, Understanding, Happiness, Prosperity &amp; Success... (Aameen)
+        </p>
+
+        <div class="w-[78px] h-[78px] mx-auto mt-5 rounded-full border border-[#bb96a0]/75 bg-gradient-to-b from-[#faf8f0] to-[#f2e4e8] flex items-center justify-center shadow-[0_6px_18px_rgba(187,150,160,0.28)]">
+          <div class="w-[64px] h-[64px] rounded-full border border-dashed border-[#b99976]/60 flex items-center justify-center">
+            <span class="font-serif-ed text-[28px] font-semibold tracking-wider text-[#4d2f3a]">S</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Intro Card 2: Cordial Invitation (Clean 3-Name Distinction) -->
+      <div class="editorial-card editorial-card-mauve reveal-item rounded-[22px] px-6 py-8 text-center overflow-hidden">
+        <span class="corner-accent ca-tl"></span>
+        <span class="corner-accent ca-tr"></span>
+        <span class="corner-accent ca-bl"></span>
+        <span class="corner-accent ca-br"></span>
+
+        <div class="font-ui text-[10.5px] font-semibold tracking-[0.26em] uppercase text-[#7a5260] mb-3.5">
+          Cordial Invitation
+        </div>
+
+        <p class="text-[15px] italic text-[#6c4d58] mb-1.5">With the heavenly blessing of</p>
+        <div class="text-[19.5px] font-semibold text-[#7a5260] leading-snug">
+          Late Mrs. &amp; Mr. Haji Abdul Sattar Sharief
+        </div>
+
+        <!-- Delicate Horizontal Divider with ✦ -->
+        <div class="flex items-center justify-center gap-3 w-2/3 mx-auto my-4 text-[#b99976] text-xs">
+          <span class="ornate-line flex-1"></span>
+          <span>✦</span>
+          <span class="ornate-line flex-1"></span>
+        </div>
+
+        <div class="text-[22px] font-semibold text-[#4d2f3a] leading-snug">
+          Haji Ali Mohammed Sharief
+        </div>
+
+        <!-- Dedicated Horizontal Ampersand Divider: ——— & ——— -->
+        <div class="flex items-center justify-center gap-3.5 w-1/2 mx-auto my-3">
+          <span class="ornate-line flex-1"></span>
+          <span class="font-serif-ed italic text-[24px] leading-none text-[#b99976]">&amp;</span>
+          <span class="ornate-line flex-1"></span>
+        </div>
+
+        <div class="text-[22px] font-semibold text-[#4d2f3a] leading-snug">
+          Mrs. Hajiyani Mariyam Ali Mohammed Sharief
+        </div>
+
+        <p class="text-[17px] leading-relaxed text-[#6c4d58] mt-4">
+          Request the honour of your presence &amp; blessing of the wedding reception of grand son &amp; grand daughter.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: EVENTS (WALIMA & NIKAH ON 25 DEC) ==================== -->
+    <section id="sec-events" class="scroll-mt-6 mb-6">
+      <div class="text-center my-7 reveal-item">
+        <div class="font-ui text-[10px] font-semibold tracking-[0.24em] uppercase text-[#7a5260]">
+          ✦ Wedding Celebrations ✦
+        </div>
+        <h2 class="text-[32px] font-medium text-[#4d2f3a] mt-1 tracking-wide">You Are Invited</h2>
+        <p class="text-[15.5px] italic text-[#6c4d58] mt-1">
+          Two auspicious gatherings on Friday, 25th December 2026
+        </p>
+      </div>
+
+      <!-- EVENT 01: WALIMA CEREMONY (MOHAMMED IKRAM & LUBABA) -->
+      <article class="editorial-card editorial-card-mauve reveal-item rounded-[22px] px-5 sm:px-6 py-7 text-center mb-5 overflow-hidden">
+        <span class="corner-accent ca-tl"></span>
+        <span class="corner-accent ca-tr"></span>
+        <span class="corner-accent ca-bl"></span>
+        <span class="corner-accent ca-br"></span>
+
+        <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#bb96a0]/20 border border-[#bb96a0]/50 font-ui text-[9.5px] font-semibold tracking-[0.2em] uppercase text-[#4d2f3a] mb-3">
+          ✦ Event 01 · 25 December 2026
+        </div>
+
+        <h3 class="text-[30px] font-semibold text-[#4d2f3a] mb-1.5">Walima Ceremony</h3>
+
+        <div class="text-[18.5px] font-semibold text-[#4d2f3a] leading-snug mb-1">
+          Mrs. Hajiyani Mariyam Ali Mohammed Sharief
+        </div>
+        <p class="text-[15.5px] italic text-[#6c4d58] leading-snug mb-3">
+          Request the honour of your presence &amp; blessing of the wedding reception of grand son
+        </p>
+
+        <div class="rounded-2xl bg-[#fcfaf4]/75 border border-[#bb96a0]/40 px-4 py-5 my-4">
+          <div class="font-script text-[39px] sm:text-[42px] text-[#4d2f3a] leading-tight font-normal">Mohammed Ikram</div>
+          <div class="text-[14.5px] italic text-[#6c4d58] mt-1">(S/o. Mrs. &amp; Mr. Altaf Ali Mohammed Sharief)</div>
+
+          <div class="flex items-center justify-center gap-3 w-2/3 mx-auto my-3 font-script text-[26px] text-[#7a5260]">
+            <span class="ornate-line flex-1"></span>
+            <span>weds</span>
+            <span class="ornate-line flex-1"></span>
+          </div>
+
+          <div class="font-script text-[42px] text-[#4d2f3a] leading-tight font-normal">Lubaba</div>
+          <div class="text-[14.5px] italic text-[#6c4d58] mt-1">(D/o. Mrs. &amp; Mr. Junaid Gazi, Nagpur)</div>
+        </div>
+
+        <div class="font-ui text-[10px] font-semibold tracking-[0.24em] uppercase text-[#7a5260] my-3">
+          :: INSHA ALLAH ::
+        </div>
+
+        <div class="rounded-[14px] bg-[#fcfaf4]/75 border border-[#bb96a0]/35 px-4 py-3.5 text-left mb-3.5 space-y-3">
+          <div class="flex items-start gap-3">
+            <div class="w-7 h-7 rounded-full bg-[#bb96a0]/25 text-[#4d2f3a] flex items-center justify-center shrink-0 mt-0.5">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </div>
+            <div>
+              <div class="text-[17px] font-semibold text-[#4d2f3a] leading-snug">Friday, 25th December 2026</div>
+              <div class="text-[15px] text-[#6c4d58]">After Namaz-e-Jumma · 2.00 p.m. Onwards</div>
+            </div>
+          </div>
+
+          <div class="border-t border-dashed border-[#bb96a0]/40 pt-3 flex items-start gap-3">
+            <div class="w-7 h-7 rounded-full bg-[#bb96a0]/25 text-[#4d2f3a] flex items-center justify-center shrink-0 mt-0.5">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="text-[17px] font-semibold text-[#4d2f3a] leading-snug">The Ballroom, Eden Greenz</div>
+              <div class="text-[15px] text-[#6c4d58]">Kamptee Road, Nagpur</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stacked Welcoming Members Box (Strictly One Name Per Line) -->
+        <div class="rounded-[14px] bg-[#fcfaf4]/70 border border-[#bb96a0]/35 px-4 py-4 mb-4 text-center">
+          <div class="font-ui text-[9.5px] font-semibold tracking-[0.2em] uppercase text-[#7a5260] mb-2.5">
+            :: Awaiting To Welcome You ::
+          </div>
+          <ul class="flex flex-col items-center gap-1.5 text-[16.5px] font-medium text-[#4d2f3a]">
+            <li>Haji Gulam Yasin Sharief</li>
+            <li>Aftab Ali Mohammed Sharief</li>
+          </ul>
+          <div class="w-12 h-px bg-[#bb96a0]/60 mx-auto my-2.5"></div>
+          <div class="text-[15px] italic text-[#6c4d58]">Nearest &amp; Dearest</div>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur" target="_blank" rel="noopener" class="btn-mauve-primary w-full py-3.5 px-4 rounded-xl font-ui text-[11px] font-semibold tracking-[0.16em] uppercase inline-flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          Get Directions
+        </a>
+
+        <div class="grid grid-cols-[1fr_1fr_44px] gap-2 mt-2.5">
+          <button type="button" onclick="downloadICS('walima')" class="py-2.5 px-2 rounded-xl border border-[#7a5260]/35 bg-[#fcfaf3]/85 text-[#4d2f3a] font-ui text-[10px] font-medium inline-flex items-center justify-center gap-1.5 active:scale-95 transition-transform">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Add to Calendar
+          </button>
+          <button type="button" onclick="copyText('The Ballroom, Eden Greenz, Kamptee Road, Nagpur')" class="py-2.5 px-2 rounded-xl border border-[#7a5260]/35 bg-[#fcfaf3]/85 text-[#4d2f3a] font-ui text-[10px] font-medium inline-flex items-center justify-center gap-1.5 active:scale-95 transition-transform">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy Address
+          </button>
+          <button type="button" aria-label="Show Venue QR Code" onclick="openQR('The Ballroom, Eden Greenz', 'Kamptee Road, Nagpur', 'https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur')" class="py-2.5 rounded-xl border border-[#7a5260]/35 bg-[#fcfaf3]/85 text-[#4d2f3a] inline-flex items-center justify-center active:scale-95 transition-transform">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm0-4h3"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- EVENT 02: NIKAH CEREMONY (MOHAMMED BAGHDAD & ZARINA) -->
+      <article class="editorial-card reveal-item rounded-[22px] px-5 sm:px-6 py-7 text-center overflow-hidden">
+        <span class="corner-accent ca-tl"></span>
+        <span class="corner-accent ca-tr"></span>
+        <span class="corner-accent ca-bl"></span>
+        <span class="corner-accent ca-br"></span>
+
+        <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#bb96a0]/20 border border-[#bb96a0]/50 font-ui text-[9.5px] font-semibold tracking-[0.2em] uppercase text-[#4d2f3a] mb-3">
+          ✦ Event 02 · 25 December 2026
+        </div>
+
+        <h3 class="text-[30px] font-semibold text-[#4d2f3a] my-1.5">Nikah Ceremony</h3>
+
+        <div class="rounded-2xl bg-[#fcfaf4]/75 border border-[#bb96a0]/40 px-4 py-5 my-4">
+          <div class="font-script text-[37px] sm:text-[40px] text-[#4d2f3a] leading-tight font-normal">Mohammed Baghdad</div>
+          <div class="text-[14.5px] italic text-[#6c4d58] mt-1">(S/o. Mrs. &amp; Mr. Asif Ali Mohammed Sharief)</div>
+
+          <div class="flex items-center justify-center gap-3 w-2/3 mx-auto my-3 font-script text-[26px] text-[#7a5260]">
+            <span class="ornate-line flex-1"></span>
+            <span>weds</span>
+            <span class="ornate-line flex-1"></span>
+          </div>
+
+          <div class="font-script text-[42px] text-[#4d2f3a] leading-tight font-normal">Zarina</div>
+          <div class="text-[14.5px] italic text-[#6c4d58] mt-1">(D/o. Mrs. &amp; Mr. Altaf Ali Mohammed Sharief)</div>
+        </div>
+
+        <div class="font-ui text-[10px] font-semibold tracking-[0.24em] uppercase text-[#7a5260] my-3">
+          :: INSHA ALLAH ::
+        </div>
+
+        <div class="rounded-[14px] bg-[#fcfaf4]/75 border border-[#bb96a0]/35 px-4 py-3.5 text-left mb-3.5 space-y-3">
+          <div class="flex items-start gap-3">
+            <div class="w-7 h-7 rounded-full bg-[#bb96a0]/25 text-[#4d2f3a] flex items-center justify-center shrink-0 mt-0.5">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </div>
+            <div>
+              <div class="text-[17px] font-semibold text-[#4d2f3a] leading-snug">Nikah On Friday, 25th December 2026</div>
+              <div class="text-[15px] text-[#6c4d58]">At 8.00 p.m. · Followed by Dinner</div>
+            </div>
+          </div>
+
+          <div class="border-t border-dashed border-[#bb96a0]/40 pt-3 flex items-start gap-3">
+            <div class="w-7 h-7 rounded-full bg-[#bb96a0]/25 text-[#4d2f3a] flex items-center justify-center shrink-0 mt-0.5">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="text-[17px] font-semibold text-[#4d2f3a] leading-snug">Green Velvet Lawn, Eden Greenz</div>
+              <div class="text-[15px] text-[#6c4d58]">Kamptee Road, Nagpur</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stacked Welcoming Members Box (Strictly One Name Per Line) -->
+        <div class="rounded-[14px] bg-[#fcfaf4]/70 border border-[#bb96a0]/35 px-4 py-4 mb-4 text-center">
+          <div class="font-ui text-[9.5px] font-semibold tracking-[0.2em] uppercase text-[#7a5260] mb-2.5">
+            :: Awaiting To Welcome You ::
+          </div>
+          <ul class="flex flex-col items-center gap-1.5 text-[16.5px] font-medium text-[#4d2f3a]">
+            <li>Haji Iqbal Gigra</li>
+            <li>Haji Gulam Yasin Sharief</li>
+            <li>Aftab Ali Mohammed Sharief</li>
+          </ul>
+          <div class="w-12 h-px bg-[#bb96a0]/60 mx-auto my-2.5"></div>
+          <div class="text-[15px] italic text-[#6c4d58]">Nearest &amp; Dearest</div>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur" target="_blank" rel="noopener" class="btn-mauve-primary w-full py-3.5 px-4 rounded-xl font-ui text-[11px] font-semibold tracking-[0.16em] uppercase inline-flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          Get Directions
+        </a>
+
+        <div class="grid grid-cols-[1fr_1fr_44px] gap-2 mt-2.5">
+          <button type="button" onclick="downloadICS('nikah_bz')" class="py-2.5 px-2 rounded-xl border border-[#7a5260]/35 bg-[#fcfaf3]/85 text-[#4d2f3a] font-ui text-[10px] font-medium inline-flex items-center justify-center gap-1.5 active:scale-95 transition-transform">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Add to Calendar
+          </button>
+          <button type="button" onclick="copyText('Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur')" class="py-2.5 px-2 rounded-xl border border-[#7a5260]/35 bg-[#fcfaf3]/85 text-[#4d2f3a] font-ui text-[10px] font-medium inline-flex items-center justify-center gap-1.5 active:scale-95 transition-transform">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy Address
+          </button>
+          <button type="button" aria-label="Show Venue QR Code" onclick="openQR('Green Velvet Lawn, Eden Greenz', 'Kamptee Road, Nagpur', 'https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur')" class="py-2.5 rounded-xl border border-[#7a5260]/35 bg-[#fcfaf3]/85 text-[#4d2f3a] inline-flex items-center justify-center active:scale-95 transition-transform">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm0-4h3"/></svg>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== SECTION 3: VENUES & NAVIGATION ==================== -->
+    <section id="sec-venues" class="scroll-mt-6 mb-6">
+      <div class="text-center my-7 reveal-item">
+        <div class="font-ui text-[10px] font-semibold tracking-[0.24em] uppercase text-[#7a5260]">
+          ✦ Navigation &amp; Directions ✦
+        </div>
+        <h2 class="text-[32px] font-medium text-[#4d2f3a] mt-1 tracking-wide">The Venues</h2>
+        <p class="text-[15.5px] italic text-[#6c4d58] mt-1">
+          One-tap directions and scannable QR codes for your convenience
+        </p>
+      </div>
+
+      <!-- Venue Card 1: The Ballroom, Eden Greenz (Walima) -->
+      <div class="editorial-card reveal-item rounded-[22px] p-5 mb-4 overflow-hidden">
+        <div class="relative h-[160px] rounded-[14px] overflow-hidden border border-[#bb96a0]/45 bg-[#f4efe5] mb-4">
+          <svg viewBox="0 0 400 170" preserveAspectRatio="none" class="w-full h-full block">
+            <rect width="400" height="170" fill="#f4efe5" />
+            <g stroke="#e3d8cd" stroke-width="1">
+              <line x1="0" y1="34" x2="400" y2="34"/><line x1="0" y1="68" x2="400" y2="68"/>
+              <line x1="0" y1="102" x2="400" y2="102"/><line x1="0" y1="136" x2="400" y2="136"/>
+              <line x1="80" y1="0" x2="80" y2="170"/><line x1="160" y1="0" x2="160" y2="170"/>
+              <line x1="240" y1="0" x2="240" y2="170"/><line x1="320" y1="0" x2="320" y2="170"/>
+            </g>
+            <rect x="44" y="20" width="48" height="30" rx="4" fill="#eadfe2" />
+            <rect x="275" y="108" width="60" height="34" rx="4" fill="#eadfe2" />
+            <path d="M-10 112 Q 130 132, 220 74 T 410 52" fill="none" stroke="#c7a4ae" stroke-width="6" stroke-linecap="round"/>
+            <path d="M88 -10 L 254 180" fill="none" stroke="#d5c0a8" stroke-width="3.5"/>
+          </svg>
+          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[56%] flex flex-col items-center gap-1.5">
+            <div class="w-9 h-9 rounded-full bg-[#faf8f0] border-2 border-[#7a5260] text-[#4d2f3a] flex items-center justify-center shadow-md">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="px-3 py-1 rounded-full bg-[#fcfaf3]/95 border border-[#bb96a0]/60 font-ui text-[10.5px] font-semibold text-[#4d2f3a] whitespace-nowrap shadow-sm">
+              The Ballroom, Eden Greenz
+            </div>
+          </div>
+          <div class="absolute bottom-2 right-2.5 px-2.5 py-0.5 rounded-md bg-[#fcfaf3]/90 font-ui text-[9px] text-[#6c4d58]">
+            Nagpur, Maharashtra
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-3 text-left mb-4">
+          <div>
+            <div class="font-ui text-[9px] font-semibold tracking-[0.2em] uppercase text-[#7a5260] mb-1">
+              Walima Ceremony · 25 Dec · 2.00 p.m. Onwards
+            </div>
+            <div class="text-[21px] font-semibold text-[#4d2f3a] leading-tight">The Ballroom, Eden Greenz</div>
+            <div class="text-[15px] text-[#6c4d58] mt-0.5">Kamptee Road, Nagpur</div>
+          </div>
+          <button type="button" onclick="openQR('The Ballroom, Eden Greenz', 'Kamptee Road, Nagpur', 'https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur')" class="w-[74px] h-[74px] p-1.5 rounded-xl bg-white border border-[#bb96a0]/50 shrink-0 cursor-pointer" aria-label="Enlarge QR Code for The Ballroom, Eden Greenz">
+            <img
+              src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&color=4d2f3a&bgcolor=ffffff&data=https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DEden%2BGreenz%2BKamptee%2BRoad%2BNagpur"
+              alt="QR Code for The Ballroom, Eden Greenz"
+              class="w-full h-full block rounded"
+              loading="lazy"
+              onerror="this.src='https://placehold.co/150x150/ffffff/4d2f3a?text=MAP+QR'"
+            />
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <a href="https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur" target="_blank" rel="noopener" class="btn-mauve-primary py-2.5 px-3 rounded-xl font-ui text-[10.5px] font-semibold tracking-[0.12em] uppercase inline-flex items-center justify-center active:scale-95 transition-transform">
+            Open in Maps
+          </a>
+          <button type="button" onclick="copyText('The Ballroom, Eden Greenz, Kamptee Road, Nagpur')" class="py-2.5 px-3 rounded-xl border border-[#7a5260]/35 bg-[#fcfaf3]/85 text-[#4d2f3a] font-ui text-[10.5px] font-medium inline-flex items-center justify-center active:scale-95 transition-transform">
+            Copy Address
+          </button>
+        </div>
+      </div>
+
+      <!-- Venue Card 2: Green Velvet Lawn, Eden Greenz (Nikah) -->
+      <div class="editorial-card editorial-card-mauve reveal-item rounded-[22px] p-5 overflow-hidden">
+        <div class="relative h-[160px] rounded-[14px] overflow-hidden border border-[#bb96a0]/45 bg-[#f3eceb] mb-4">
+          <svg viewBox="0 0 400 170" preserveAspectRatio="none" class="w-full h-full block">
+            <rect width="400" height="170" fill="#f3eceb" />
+            <g stroke="#e4d6da" stroke-width="1">
+              <line x1="0" y1="34" x2="400" y2="34"/><line x1="0" y1="68" x2="400" y2="68"/>
+              <line x1="0" y1="102" x2="400" y2="102"/><line x1="0" y1="136" x2="400" y2="136"/>
+              <line x1="80" y1="0" x2="80" y2="170"/><line x1="160" y1="0" x2="160" y2="170"/>
+              <line x1="240" y1="0" x2="240" y2="170"/><line x1="320" y1="0" x2="320" y2="170"/>
+            </g>
+            <rect x="270" y="22" width="54" height="32" rx="4" fill="#e8d8dd" />
+            <rect x="52" y="104" width="66" height="34" rx="4" fill="#e8d8dd" />
+            <path d="M-10 62 Q 160 40, 230 98 T 410 112" fill="none" stroke="#c39da7" stroke-width="6" stroke-linecap="round"/>
+            <path d="M292 -10 L 142 180" fill="none" stroke="#d5c0a8" stroke-width="3.5"/>
+          </svg>
+          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[56%] flex flex-col items-center gap-1.5">
+            <div class="w-9 h-9 rounded-full bg-[#faf8f0] border-2 border-[#7a5260] text-[#4d2f3a] flex items-center justify-center shadow-md">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="px-3 py-1 rounded-full bg-[#fcfaf3]/95 border border-[#bb96a0]/60 font-ui text-[10.5px] font-semibold text-[#4d2f3a] whitespace-nowrap shadow-sm">
+              Green Velvet Lawn, Eden Greenz
+            </div>
+          </div>
+          <div class="absolute bottom-2 right-2.5 px-2.5 py-0.5 rounded-md bg-[#fcfaf3]/90 font-ui text-[9px] text-[#6c4d58]">
+            Nagpur, Maharashtra
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-3 text-left mb-4">
+          <div>
+            <div class="font-ui text-[9px] font-semibold tracking-[0.2em] uppercase text-[#7a5260] mb-1">
+              Nikah Ceremony · 25 Dec · 8.00 p.m.
+            </div>
+            <div class="text-[21px] font-semibold text-[#4d2f3a] leading-tight">Green Velvet Lawn, Eden Greenz</div>
+            <div class="text-[15px] text-[#6c4d58] mt-0.5">Kamptee Road, Nagpur</div>
+          </div>
+          <button type="button" onclick="openQR('Green Velvet Lawn, Eden Greenz', 'Kamptee Road, Nagpur', 'https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur')" class="w-[74px] h-[74px] p-1.5 rounded-xl bg-white border border-[#bb96a0]/50 shrink-0 cursor-pointer" aria-label="Enlarge QR Code for Green Velvet Lawn, Eden Greenz">
+            <img
+              src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&color=4d2f3a&bgcolor=ffffff&data=https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DEden%2BGreenz%2BKamptee%2BRoad%2BNagpur"
+              alt="QR Code for Green Velvet Lawn, Eden Greenz"
+              class="w-full h-full block rounded"
+              loading="lazy"
+              onerror="this.src='https://placehold.co/150x150/ffffff/4d2f3a?text=MAP+QR'"
+            />
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <a href="https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur" target="_blank" rel="noopener" class="btn-mauve-primary py-2.5 px-3 rounded-xl font-ui text-[10.5px] font-semibold tracking-[0.12em] uppercase inline-flex items-center justify-center active:scale-95 transition-transform">
+            Open in Maps
+          </a>
+          <button type="button" onclick="copyText('Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur')" class="py-2.5 px-3 rounded-xl border border-[#7a5260]/35 bg-[#fcfaf3]/85 text-[#4d2f3a] font-ui text-[10.5px] font-medium inline-flex items-center justify-center active:scale-95 transition-transform">
+            Copy Address
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: BLESSING, COUNTDOWN, R.S.V.P. & OUTRO ==================== -->
+    <section id="sec-blessing" class="scroll-mt-6">
+      <!-- Quote Card -->
+      <div class="editorial-card reveal-item rounded-[22px] px-6 py-8 text-center mb-5 overflow-hidden">
+        <span class="corner-accent ca-tl"></span>
+        <span class="corner-accent ca-tr"></span>
+        <span class="corner-accent ca-bl"></span>
+        <span class="corner-accent ca-br"></span>
+
+        <p class="text-[20px] leading-relaxed italic text-[#4d2f3a] mb-3.5">
+          “Your presence will make our celebration complete; your blessings will make our journey more beautiful.”
+        </p>
+        <div class="font-script text-[34px] text-[#7a5260]">✦ Sharief Family ✦</div>
+      </div>
+
+      <!-- Live Countdown Timer (Target: Thursday, 24 December 2026 19:30 IST) -->
+      <div class="text-center my-6 reveal-item">
+        <div class="font-ui text-[10px] font-semibold tracking-[0.22em] uppercase text-[#7a5260]">
+          ✦ Counting Down To The Celebrations ✦
+        </div>
+        <div class="grid grid-cols-4 gap-2.5 mt-4">
+          <div class="rounded-2xl bg-[#fcfaf3]/85 backdrop-blur border border-[#bb96a0]/40 py-3.5 px-1.5 shadow-sm">
+            <div id="cd-days" class="text-[28px] font-semibold text-[#4d2f3a] leading-none">00</div>
+            <div class="font-ui text-[8.5px] font-semibold tracking-[0.14em] uppercase text-[#6c4d58] mt-1.5">Days</div>
+          </div>
+          <div class="rounded-2xl bg-[#fcfaf3]/85 backdrop-blur border border-[#bb96a0]/40 py-3.5 px-1.5 shadow-sm">
+            <div id="cd-hours" class="text-[28px] font-semibold text-[#4d2f3a] leading-none">00</div>
+            <div class="font-ui text-[8.5px] font-semibold tracking-[0.14em] uppercase text-[#6c4d58] mt-1.5">Hours</div>
+          </div>
+          <div class="rounded-2xl bg-[#fcfaf3]/85 backdrop-blur border border-[#bb96a0]/40 py-3.5 px-1.5 shadow-sm">
+            <div id="cd-mins" class="text-[28px] font-semibold text-[#4d2f3a] leading-none">00</div>
+            <div class="font-ui text-[8.5px] font-semibold tracking-[0.14em] uppercase text-[#6c4d58] mt-1.5">Minutes</div>
+          </div>
+          <div class="rounded-2xl bg-[#fcfaf3]/85 backdrop-blur border border-[#bb96a0]/40 py-3.5 px-1.5 shadow-sm">
+            <div id="cd-secs" class="text-[28px] font-semibold text-[#4d2f3a] leading-none">00</div>
+            <div class="font-ui text-[8.5px] font-semibold tracking-[0.14em] uppercase text-[#6c4d58] mt-1.5">Seconds</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- R.S.V.P. & Contacts Card -->
+      <div class="editorial-card editorial-card-mauve reveal-item rounded-[22px] px-6 py-7 text-center mb-5 overflow-hidden">
+        <div class="font-ui text-[10px] font-semibold tracking-[0.22em] uppercase text-[#7a5260] mb-2.5">
+          ✦ R.S.V.P. &amp; Contacts ✦
+        </div>
+        <div class="font-ui text-[13px] font-semibold tracking-[0.18em] uppercase text-[#4d2f3a] mb-1">
+          JANTA MARKETING
+        </div>
+        <div class="text-[15.5px] text-[#6c4d58] mb-4">
+          Sevasadan Chowk, Central Avenue, Nagpur
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <a href="tel:+919370183917" class="flex items-center justify-between px-4 py-2.5 rounded-xl bg-[#fcfaf4]/85 border border-[#bb96a0]/40 text-[#4d2f3a] text-[16px] font-medium active:scale-[0.99] transition-transform">
+            <span>Altaf Sharief</span>
+            <span class="font-ui text-[12px] font-semibold tracking-wider text-[#7a5260]">9370183917</span>
+          </a>
+          <a href="tel:+919325026611" class="flex items-center justify-between px-4 py-2.5 rounded-xl bg-[#fcfaf4]/85 border border-[#bb96a0]/40 text-[#4d2f3a] text-[16px] font-medium active:scale-[0.99] transition-transform">
+            <span>Aftab Sharief</span>
+            <span class="font-ui text-[12px] font-semibold tracking-wider text-[#7a5260]">9325026611</span>
+          </a>
+          <a href="tel:+919373101777" class="flex items-center justify-between px-4 py-2.5 rounded-xl bg-[#fcfaf4]/85 border border-[#bb96a0]/40 text-[#4d2f3a] text-[16px] font-medium active:scale-[0.99] transition-transform">
+            <span>Asif Sharief</span>
+            <span class="font-ui text-[12px] font-semibold tracking-wider text-[#7a5260]">9373101777</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Share & Keepsake Buttons -->
+      <div class="flex flex-col gap-2.5 mb-5 reveal-item">
+        <button id="share-btn" type="button" class="btn-mauve-primary w-full py-3.5 px-5 rounded-xl font-ui text-[11px] font-semibold tracking-[0.18em] uppercase inline-flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          Share Invitation
+        </button>
+        <button id="keepsake-btn" type="button" class="w-full py-3.5 px-5 rounded-xl border border-[#7a5260]/45 bg-[#fcfaf3]/90 text-[#4d2f3a] font-ui text-[11px] font-semibold tracking-[0.18em] uppercase active:scale-[0.98] transition-transform">
+          ✦ Open Keepsake ✦
+        </button>
+      </div>
+
+      <!-- Footer Card -->
+      <div class="editorial-card reveal-item rounded-[22px] px-5 py-5 text-center overflow-hidden">
+        <div class="text-[16.5px] font-semibold text-[#4d2f3a]">
+          Friday, 25 December 2026 · Nagpur, Maharashtra
+        </div>
+        <div class="flex items-center justify-center gap-3 w-1/2 mx-auto my-2.5 text-[#b99976] text-xs">
+          <span class="ornate-line flex-1"></span>
+          <span>✦</span>
+          <span class="ornate-line flex-1"></span>
+        </div>
+        <div class="text-[14.5px] italic text-[#6c4d58]">
+          Two families · Two hearts · One beautiful beginning
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       STICKY 4-TAB BOTTOM NAVIGATION BAR
+       ========================================================================= -->
+  <nav id="bottom-nav" aria-label="Invitation Sections" class="fixed bottom-3.5 left-1/2 -translate-x-1/2 translate-y-5 w-[min(92vw,420px)] z-[65] bg-[#fcfaf4]/92 backdrop-blur-lg border border-[#bb96a0]/50 rounded-full p-1.5 grid grid-cols-4 gap-1 shadow-[0_12px_32px_rgba(77,47,58,0.14)] opacity-0 pointer-events-none transition-all duration-500">
+    <button type="button" data-target="sec-invitation" class="nav-tab active rounded-full py-2 px-1 font-ui text-[10.5px] font-medium text-[#6c4d58] transition-all">Invitation</button>
+    <button type="button" data-target="sec-events" class="nav-tab rounded-full py-2 px-1 font-ui text-[10.5px] font-medium text-[#6c4d58] transition-all">Events</button>
+    <button type="button" data-target="sec-venues" class="nav-tab rounded-full py-2 px-1 font-ui text-[10.5px] font-medium text-[#6c4d58] transition-all">Venues</button>
+    <button type="button" data-target="sec-blessing" class="nav-tab rounded-full py-2 px-1 font-ui text-[10.5px] font-medium text-[#6c4d58] transition-all">Blessing</button>
+  </nav>
+
+  <!-- =========================================================================
+       QR CODE MODAL
+       ========================================================================= -->
+  <div id="qr-modal" role="dialog" aria-modal="true" class="fixed inset-0 z-[120] hidden items-center justify-center p-4 bg-[#3c232d]/45 backdrop-blur-sm">
+    <div class="relative w-[min(92vw,400px)] max-h-[86vh] overflow-y-auto rounded-[20px] bg-[#faf8f0] border border-[#bb96a0]/60 p-6 text-center shadow-2xl">
+      <button type="button" onclick="closeModal('qr-modal')" aria-label="Close" class="absolute top-3 right-3 w-8 h-8 rounded-full border border-[#bb96a0]/55 bg-[#f1eedd] text-[#4d2f3a] text-lg leading-none flex items-center justify-center">&times;</button>
+      <div class="font-ui text-[10px] font-semibold tracking-[0.22em] uppercase text-[#7a5260] mb-2">✦ Scan For Directions ✦</div>
+      <h3 id="qr-venue-name" class="text-[24px] font-semibold text-[#4d2f3a] mb-1"></h3>
+      <p id="qr-venue-addr" class="text-[15px] text-[#6c4d58] mb-4"></p>
+      <div class="w-[196px] h-[196px] mx-auto mb-5 p-2.5 bg-white rounded-2xl border border-[#bb96a0]/45">
+        <img id="qr-modal-img" src="" alt="Venue Location QR Code" class="w-full h-full block" />
+      </div>
+      <a id="qr-maps-link" href="#" target="_blank" rel="noopener" class="btn-mauve-primary w-full py-3 rounded-xl font-ui text-[11px] font-semibold tracking-[0.16em] uppercase inline-flex items-center justify-center">
+        Open in Google Maps
+      </a>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       PRINTABLE KEEPSAKE SUMMARY MODAL (ONLY EVENT 01 & EVENT 02)
+       ========================================================================= -->
+  <div id="keepsake-modal" role="dialog" aria-modal="true" class="fixed inset-0 z-[120] hidden items-center justify-center p-4 bg-[#3c232d]/45 backdrop-blur-sm">
+    <div class="relative w-[min(92vw,410px)] max-h-[86vh] overflow-y-auto rounded-[20px] bg-[#faf8f0] border border-[#bb96a0]/60 p-6 text-center shadow-2xl">
+      <button type="button" onclick="closeModal('keepsake-modal')" aria-label="Close" class="no-print absolute top-3 right-3 w-8 h-8 rounded-full border border-[#bb96a0]/55 bg-[#f1eedd] text-[#4d2f3a] text-lg leading-none flex items-center justify-center">&times;</button>
+
+      <div class="font-arabic text-[24px] text-[#4d2f3a]">بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ</div>
+      <div class="font-ui text-[9.5px] font-semibold tracking-[0.22em] uppercase text-[#7a5260] my-1">✦ Wedding Keepsake ✦</div>
+      <h3 class="font-script text-[36px] text-[#4d2f3a] font-normal leading-tight">Sharief Family</h3>
+      <p class="text-[14px] text-[#6c4d58] mb-4">Friday, 25 December 2026 · Nagpur, Maharashtra</p>
+
+      <div class="text-left p-3.5 rounded-xl bg-[#f4e8eb]/70 border border-[#bb96a0]/40 mb-3">
+        <div class="font-ui text-[9px] font-semibold tracking-[0.2em] uppercase text-[#7a5260]">Event 01 · Walima Ceremony</div>
+        <div class="text-[18px] font-semibold text-[#4d2f3a] mt-0.5">Mohammed Ikram weds Lubaba</div>
+        <div class="text-[14.5px] text-[#6c4d58]">Friday, 25th December 2026 · After Namaz-e-Jumma · 2.00 p.m. Onwards</div>
+        <div class="text-[14.5px] text-[#3c232d]">The Ballroom, Eden Greenz, Kamptee Road, Nagpur</div>
+      </div>
+
+      <div class="text-left p-3.5 rounded-xl bg-[#f4e8eb]/70 border border-[#bb96a0]/40 mb-3">
+        <div class="font-ui text-[9px] font-semibold tracking-[0.2em] uppercase text-[#7a5260]">Event 02 · Nikah Ceremony</div>
+        <div class="text-[18px] font-semibold text-[#4d2f3a] mt-0.5">Mohammed Baghdad weds Zarina</div>
+        <div class="text-[14.5px] text-[#6c4d58]">Friday, 25th December 2026 · At 8.00 p.m. · Followed by Dinner</div>
+        <div class="text-[14.5px] text-[#3c232d]">Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur</div>
+      </div>
+
+      <div class="text-left p-3.5 rounded-xl bg-[#f4e8eb]/70 border border-[#bb96a0]/40 mb-3">
+        <div class="font-ui text-[9px] font-semibold tracking-[0.2em] uppercase text-[#7a5260]">Event 02 · Walima Ceremony</div>
+        <div class="text-[18px] font-semibold text-[#4d2f3a] mt-0.5">Mohammed Ikram weds Lubaba</div>
+        <div class="text-[14.5px] text-[#6c4d58]">Friday, 25th December 2026 · After Namaz-e-Jumma · 2.00 p.m. Onwards</div>
+        <div class="text-[14.5px] text-[#3c232d]">The Ballroom, Eden Greenz, Kamptee Road, Nagpur</div>
+      </div>
+
+      <div class="text-[13.5px] text-[#6c4d58] leading-relaxed my-3">
+        <strong class="text-[#4d2f3a]">R.S.V.P.:</strong> JANTA MARKETING, Sevasadan Chowk, Central Avenue, Nagpur<br />
+        Altaf Sharief: 9370183917 · Aftab Sharief: 9325026611 · Asif Sharief: 9373101777
+      </div>
+
+      <button type="button" onclick="window.print()" class="no-print btn-mauve-primary w-full py-3 rounded-xl font-ui text-[11px] font-semibold tracking-[0.16em] uppercase">
+        Print / Save Keepsake
+      </button>
+    </div>
+  </div>
+
+  <!-- TOAST MESSAGE BOX (NO alert() USED) -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-20 left-1/2 -translate-x-1/2 translate-y-4 z-[150] px-4 py-2.5 rounded-full bg-[#4d2f3a] text-[#faf8f0] font-ui text-[11px] tracking-wide shadow-xl opacity-0 pointer-events-none transition-all duration-300 whitespace-nowrap"></div>
+
+  <script>
+    /* =========================================================================
+       1. ROMANTIC INSTRUMENTAL SYNTHESIZER (WEB AUDIO API — G MAJOR)
+          - 3 layers: Warm velvet pads, plucked harp-guitar arpeggios, soft flute-bell lead.
+          - Routed through DynamicsCompressorNode & warm lowpass echo delay.
+          - Tuned to master gain 0.62 so it is clearly audible yet smooth & decent.
+       ========================================================================= */
+    const WeddingAudio = (() => {
+      let ctx = null;
+      let masterGain = null;
+      let isPlaying = false;
+      let timerId = null;
+      let stepIndex = 0;
+
+      // G Major warm chord progression (frequencies in Hz)
+      const chords = [
+        [196.00, 246.94, 293.66, 369.99], // Gmaj7
+        [164.81, 246.94, 293.66, 392.00], // Em7
+        [130.81, 196.00, 246.94, 329.63], // Cmaj7
+        [146.83, 220.00, 293.66, 392.00], // Dsus4
+        [123.47, 185.00, 220.00, 293.66], // Bm7
+        [164.81, 196.00, 246.94, 329.63], // Em7
+        [110.00, 196.00, 261.63, 329.63], // Am7
+        [146.83, 220.00, 261.63, 369.99]  // D7
+      ];
+
+      // Lyrical soft flute-bell melody (64 eighth-note steps)
+      const melody = [
+        587.33, null, 659.25, 739.99,  783.99, null, 659.25, null,
+        587.33, null, 493.88, 587.33,  659.25, null, 587.33, null,
+        523.25, null, 587.33, 659.25,  783.99, null, 739.99, 659.25,
+        587.33, null, 493.88, null,    440.00, null, 587.33, null,
+        739.99, null, 659.25, 587.33,  659.25, null, 493.88, null,
+        523.25, null, 587.33, 659.25,  587.33, null, 493.88, null,
+        440.00, null, 523.25, 587.33,  659.25, null, 587.33, 523.25,
+        587.33, null, 659.25, null,    587.33, null, null,   null
+      ];
+
+      function init() {
+        if (ctx) return;
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        ctx = new AudioCtx();
+
+        const compressor = ctx.createDynamicsCompressor();
+        compressor.threshold.setValueAtTime(-16, ctx.currentTime);
+        compressor.knee.setValueAtTime(18, ctx.currentTime);
+        compressor.ratio.setValueAtTime(4, ctx.currentTime);
+        compressor.attack.setValueAtTime(0.01, ctx.currentTime);
+        compressor.release.setValueAtTime(0.25, ctx.currentTime);
+
+        masterGain = ctx.createGain();
+        masterGain.gain.setValueAtTime(0.001, ctx.currentTime);
+
+        // Warm lowpass stereo-feel delay
+        const delay = ctx.createDelay(0.6);
+        delay.delayTime.setValueAtTime(0.36, ctx.currentTime);
+        const feedback = ctx.createGain();
+        feedback.gain.setValueAtTime(0.26, ctx.currentTime);
+        const echoFilter = ctx.createBiquadFilter();
+        echoFilter.type = 'lowpass';
+        echoFilter.frequency.setValueAtTime(2100, ctx.currentTime);
+
+        delay.connect(echoFilter);
+        echoFilter.connect(feedback);
+        feedback.connect(delay);
+        echoFilter.connect(compressor);
+
+        masterGain.connect(compressor);
+        masterGain.connect(delay);
+        compressor.connect(ctx.destination);
+      }
+
+      function playPad(notes, now) {
+        notes.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          const filter = ctx.createBiquadFilter();
+          osc.type = idx === 0 ? 'triangle' : 'sine';
+          osc.frequency.setValueAtTime(freq, now);
+          filter.type = 'lowpass';
+          filter.frequency.setValueAtTime(950, now);
+
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.linearRampToValueAtTime(0.075, now + 0.7);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 3.4);
+
+          osc.connect(filter);
+          filter.connect(gain);
+          gain.connect(masterGain);
+          osc.start(now);
+          osc.stop(now + 3.5);
+        });
+      }
+
+      function playPluck(freq, now) {
+        const osc = ctx.createOscillator();
+        const overtone = ctx.createOscillator();
+        const gain = ctx.createGain();
+        const overGain = ctx.createGain();
+        const filter = ctx.createBiquadFilter();
+
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq * 2, now);
+        overtone.type = 'sine';
+        overtone.frequency.setValueAtTime(freq * 4, now);
+        overGain.gain.setValueAtTime(0.035, now);
+
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(2400, now);
+        filter.frequency.exponentialRampToValueAtTime(700, now + 0.9);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.16, now + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.35);
+
+        osc.connect(filter);
+        overtone.connect(overGain);
+        overGain.connect(filter);
+        filter.connect(gain);
+        gain.connect(masterGain);
+
+        osc.start(now);
+        overtone.start(now);
+        osc.stop(now + 1.4);
+        overtone.stop(now + 1.4);
+      }
+
+      function playFluteLead(freq, now) {
+        const osc = ctx.createOscillator();
+        const vib = ctx.createOscillator();
+        const vibGain = ctx.createGain();
+        const gain = ctx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+
+        vib.type = 'sine';
+        vib.frequency.setValueAtTime(4.8, now);
+        vibGain.gain.setValueAtTime(2.6, now);
+        vib.connect(vibGain);
+        vibGain.connect(osc.frequency);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.18, now + 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.15);
+
+        osc.connect(gain);
+        gain.connect(masterGain);
+
+        osc.start(now);
+        vib.start(now);
+        osc.stop(now + 1.2);
+        vib.stop(now + 1.2);
+      }
+
+      function tick() {
+        if (!isPlaying || !ctx) return;
+        const now = ctx.currentTime + 0.04;
+        const barIdx = Math.floor(stepIndex / 8) % chords.length;
+        const stepInBar = stepIndex % 8;
+        const chord = chords[barIdx];
+
+        if (stepInBar === 0) playPad(chord, now);
+
+        const arpOrder = [0, 1, 2, 3, 2, 1, 3, 2];
+        playPluck(chord[arpOrder[stepInBar]], now);
+
+        const leadNote = melody[stepIndex % melody.length];
+        if (leadNote) playFluteLead(leadNote, now);
+
+        stepIndex = (stepIndex + 1) % melody.length;
+      }
+
+      function start() {
+        try {
+          init();
+          if (ctx.state === 'suspended') ctx.resume();
+          if (isPlaying) return;
+          isPlaying = true;
+          masterGain.gain.cancelScheduledValues(ctx.currentTime);
+          masterGain.gain.linearRampToValueAtTime(0.62, ctx.currentTime + 0.7);
+          tick();
+          timerId = setInterval(tick, 410);
+          updateUI();
+        } catch (err) {
+          // Graceful fallback if audio context is restricted
+        }
+      }
+
+      function pause() {
+        if (!isPlaying) return;
+        isPlaying = false;
+        clearInterval(timerId);
+        try {
+          if (ctx && masterGain) {
+            masterGain.gain.cancelScheduledValues(ctx.currentTime);
+            masterGain.gain.linearRampToValueAtTime(0.0001, ctx.currentTime + 0.35);
+          }
+        } catch (err) {}
+        updateUI();
+      }
+
+      function toggle() {
+        isPlaying ? pause() : start();
+      }
+
+      function updateUI() {
+        const btn = document.getElementById('music-btn');
+        const lbl = document.getElementById('music-label');
+        btn.classList.toggle('music-playing', isPlaying);
+        lbl.textContent = isPlaying ? 'MUTE' : 'PLAY';
+      }
+
+      return { start, pause, toggle };
+    })();
+
+    /* =========================================================================
+       2. LIVE 3-LAYER MOVING PARALLAX BACKGROUND + CONTINUOUS 5-STOP
+          SCROLL-REACTIVE CREAM (#f1eedd) & MAUVE (#bb96a0) COLOR INTERPOLATOR
+       ========================================================================= */
+    (() => {
+      const canvas = document.getElementById('live-canvas');
+      const ctx = canvas.getContext('2d');
+      const halo1 = document.getElementById('halo-1');
+      const halo2 = document.getElementById('halo-2');
+      let W = 0, H = 0, dpr = 1;
+      let targetScroll = 0, smoothScroll = 0, scrollVelocity = 0;
+      let t = 0;
+
+      const petals = [];
+      const pearls = [];
+      const ornaments = Array.from(document.querySelectorAll('.parallax-ornament'));
+
+      // 5 Exact Light Theme Color Stops Strictly Inside Cream (#f1eedd) & Mauve (#bb96a0)
+      const colorStops = [
+        { p: 0.00, rgb: [241, 238, 221] }, // Stop 0 (Intro): Warm Cream (#f1eedd)
+        { p: 0.25, rgb: [242, 228, 228] }, // Stop 1 (Event 01 Nikah): Soft Blush Cream-Mauve (#f2e4e4)
+        { p: 0.50, rgb: [232, 212, 218] }, // Stop 2 (Event 02 Walima): Soft Dusty Mauve Mist (#e8d4da)
+        { p: 0.75, rgb: [238, 229, 223] }, // Stop 3 (Venues): Warm Cream-Mauve Champagne (#eee5df)
+        { p: 1.00, rgb: [243, 232, 230] }  // Stop 4 (Blessing & Outro): Soft Rose-Cream (#f3e8e6)
+      ];
+
+      function interpolateCreamMauve(progress) {
+        const clamped = Math.max(0, Math.min(1, progress));
+        for (let i = 0; i < colorStops.length - 1; i++) {
+          const a = colorStops[i];
+          const b = colorStops[i + 1];
+          if (clamped >= a.p && clamped <= b.p) {
+            const local = (clamped - a.p) / (b.p - a.p);
+            const r = Math.round(a.rgb[0] + (b.rgb[0] - a.rgb[0]) * local);
+            const g = Math.round(a.rgb[1] + (b.rgb[1] - a.rgb[1]) * local);
+            const bl = Math.round(a.rgb[2] + (b.rgb[2] - a.rgb[2]) * local);
+            return `rgb(${r}, ${g}, ${bl})`;
+          }
+        }
+        return 'rgb(241, 238, 221)';
+      }
+
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        W = window.innerWidth;
+        H = window.innerHeight;
+        canvas.width = W * dpr;
+        canvas.height = H * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function seedParticles() {
+        petals.length = 0;
+        pearls.length = 0;
+
+        for (let i = 0; i < 20; i++) {
+          petals.push({
+            x: Math.random() * W,
+            y: Math.random() * H,
+            size: 5 + Math.random() * 7.5,
+            depth: 0.25 + Math.random() * 0.75,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.012,
+            swayAmp: 12 + Math.random() * 20,
+            swaySpeed: 0.4 + Math.random() * 0.7,
+            phase: Math.random() * Math.PI * 2,
+            driftY: 0.14 + Math.random() * 0.24,
+            alpha: 0.16 + Math.random() * 0.22
+          });
+        }
+
+        for (let i = 0; i < 28; i++) {
+          pearls.push({
+            x: Math.random() * W,
+            y: Math.random() * H,
+            r: 1.5 + Math.random() * 3.4,
+            depth: 0.2 + Math.random() * 0.75,
+            phase: Math.random() * Math.PI * 2,
+            hue: i % 2 === 0 ? '187, 150, 160' : '185, 153, 118'
+          });
+        }
+      }
+
+      // Layer B.1: Hairline Moroccan Quatrefoil Diamond Lattice
+      function drawQuatrefoilLattice(scrollY) {
+        const cell = 68;
+        const offsetY = -(scrollY * 0.16) % cell;
+        const offsetX = Math.sin(t * 0.22) * 8;
+        ctx.save();
+        ctx.strokeStyle = 'rgba(187, 150, 160, 0.16)';
+        ctx.lineWidth = 0.85;
+
+        for (let y = offsetY - cell; y < H + cell; y += cell) {
+          for (let x = offsetX - cell; x < W + cell; x += cell) {
+            const cx = x + cell * 0.5;
+            const cy = y + cell * 0.5;
+            const r = cell * 0.34;
+            ctx.beginPath();
+            ctx.moveTo(cx, cy - r);
+            ctx.quadraticCurveTo(cx + r * 0.52, cy - r * 0.52, cx + r, cy);
+            ctx.quadraticCurveTo(cx + r * 0.52, cy + r * 0.52, cx, cy + r);
+            ctx.quadraticCurveTo(cx - r * 0.52, cy + r * 0.52, cx - r, cy);
+            ctx.quadraticCurveTo(cx - r * 0.52, cy - r * 0.52, cx, cy - r);
+            ctx.stroke();
+          }
+        }
+        ctx.restore();
+      }
+
+      // Layer B.2: 3 Flowing Rose-Mauve & Champagne Silk Threads
+      function drawSilkThreads(scrollY, vel) {
+        const threads = [
+          { yRatio: 0.22, amp: 28, freq: 0.007,  speed: 0.55,  color: 'rgba(187, 150, 160, 0.25)', width: 1.3 },
+          { yRatio: 0.53, amp: 34, freq: 0.0055, speed: -0.45, color: 'rgba(185, 153, 118, 0.22)', width: 1.15 },
+          { yRatio: 0.81, amp: 24, freq: 0.008,  speed: 0.60,  color: 'rgba(152, 108, 122, 0.18)', width: 1.2 }
+        ];
+
+        threads.forEach((rb, idx) => {
+          ctx.save();
+          ctx.beginPath();
+          const baseY = H * rb.yRatio + Math.sin(scrollY * 0.003 + idx) * 26;
+          const waveBoost = Math.min(Math.abs(vel) * 0.65, 26);
+
+          for (let x = 0; x <= W; x += 14) {
+            const y =
+              baseY +
+              Math.sin(x * rb.freq + t * rb.speed + scrollY * 0.005) * (rb.amp + waveBoost) +
+              Math.cos(x * rb.freq * 0.5 - t * 0.35) * 10;
+            if (x === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          }
+
+          ctx.strokeStyle = rb.color;
+          ctx.lineWidth = rb.width;
+          ctx.stroke();
+          ctx.restore();
+        });
+      }
+
+      // Layer B.3: 3-Depth Floating Translucent Mauve Petals
+      function drawPetals(vel) {
+        petals.forEach(p => {
+          p.y -= p.driftY + vel * p.depth * 0.12;
+          p.angle += p.spin + vel * 0.0005;
+
+          if (p.y < -30) { p.y = H + 30; p.x = Math.random() * W; }
+          if (p.y > H + 30) { p.y = -30; p.x = Math.random() * W; }
+
+          const px = p.x + Math.sin(t * p.swaySpeed + p.phase) * p.swayAmp;
+
+          ctx.save();
+          ctx.translate(px, p.y);
+          ctx.rotate(p.angle);
+          ctx.fillStyle = `rgba(187, 150, 160, ${p.alpha})`;
+          ctx.beginPath();
+          ctx.moveTo(0, -p.size);
+          ctx.bezierCurveTo(p.size * 0.75, -p.size * 0.4, p.size * 0.65, p.size * 0.6, 0, p.size);
+          ctx.bezierCurveTo(-p.size * 0.65, p.size * 0.6, -p.size * 0.75, -p.size * 0.4, 0, -p.size);
+          ctx.fill();
+          ctx.restore();
+        });
+      }
+
+      // Layer B.4: Shimmering Pearlescent Bokeh Orbs
+      function drawPearls(vel) {
+        pearls.forEach(pt => {
+          pt.y -= 0.12 * pt.depth + vel * pt.depth * 0.08;
+          if (pt.y < -16) { pt.y = H + 16; pt.x = Math.random() * W; }
+          if (pt.y > H + 16) { pt.y = -16; pt.x = Math.random() * W; }
+
+          const pulse = 0.22 + 0.28 * (0.5 + 0.5 * Math.sin(t * 1.45 + pt.phase));
+          ctx.beginPath();
+          ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${pt.hue}, ${pulse})`;
+          ctx.fill();
+        });
+      }
+
+      function animate() {
+        t += 0.014;
+        const prev = smoothScroll;
+        smoothScroll += (targetScroll - smoothScroll) * 0.085;
+        scrollVelocity = smoothScroll - prev;
+
+        // Continuous Frame-by-Frame Scroll Progress Color Shift (Cream <-> Soft Mauve)
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const progress = Math.max(0, Math.min(1, smoothScroll / maxScroll));
+        document.body.style.backgroundColor = interpolateCreamMauve(progress);
+
+        const mauvePeak = 1 - Math.abs(progress - 0.5) / 0.5;
+        if (halo1 && halo2) {
+          halo1.style.opacity = (0.40 + mauvePeak * 0.24).toFixed(2);
+          halo2.style.opacity = (0.42 + (1 - mauvePeak) * 0.16).toFixed(2);
+        }
+
+        ctx.clearRect(0, 0, W, H);
+        drawQuatrefoilLattice(smoothScroll);
+        drawSilkThreads(smoothScroll, scrollVelocity);
+        drawPetals(scrollVelocity);
+        drawPearls(scrollVelocity);
+
+        // Layer C: Parallax Foil-Stamped SVG Ornaments
+        ornaments.forEach(el => {
+          const speed = parseFloat(el.dataset.speed || 0.12);
+          const rot = parseFloat(el.dataset.rot || 0.04);
+          const ty = ((smoothScroll * speed) % 160) - 40;
+          const deg = smoothScroll * rot + Math.sin(t * 0.7) * 3.8;
+          el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) rotate(${deg.toFixed(2)}deg)`;
+        });
+
+        requestAnimationFrame(animate);
+      }
+
+      window.addEventListener('scroll', () => {
+        targetScroll = window.scrollY || window.pageYOffset;
+      }, { passive: true });
+      window.addEventListener('resize', () => { resize(); seedParticles(); });
+
+      resize();
+      seedParticles();
+      animate();
+    })();
+
+    /* =========================================================================
+       3. BULLETPROOF 3-PHASE ZERO-OVERLAP ENVELOPE OPENING FLOW
+       ========================================================================= */
+    const envelopeStage = document.getElementById('envelope-stage');
+    const envelopeOverlay = document.getElementById('envelope-overlay');
+    const openBtn = document.getElementById('open-btn');
+    const mainContent = document.getElementById('main-content');
+    const topControls = document.getElementById('top-controls');
+    const bottomNav = document.getElementById('bottom-nav');
+
+    let opened = false;
+    function openInvitation() {
+      if (opened) return;
+      opened = true;
+
+      // Phase 1 (0ms): Start music immediately, fade seal, rotate top flap upward
+      WeddingAudio.start();
+      envelopeOverlay.classList.add('opening-ui');
+      envelopeStage.classList.add('phase-1');
+
+      // Phase 2 (300ms): Drop flap behind everything (z-index: 1) and fade out completely
+      setTimeout(() => {
+        envelopeStage.classList.add('phase-2-flap');
+      }, 300);
+
+      // Phase 3 (360ms): Elevate inner preview card forward unobstructed (z-index: 20)
+      setTimeout(() => {
+        envelopeStage.classList.add('phase-3-card');
+      }, 360);
+
+      // Phase 4 (1200ms): Dissolve splash overlay smoothly into scrollable invitation
+      setTimeout(() => {
+        envelopeOverlay.classList.add('dissolving');
+        document.body.classList.remove('locked');
+        mainContent.classList.remove('opacity-0', 'translate-y-5');
+        mainContent.classList.add('opacity-100', 'translate-y-0');
+
+        topControls.classList.remove('opacity-0', '-translate-y-2.5', 'pointer-events-none');
+        topControls.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
+
+        bottomNav.classList.remove('opacity-0', 'translate-y-5', 'pointer-events-none');
+        bottomNav.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
+      }, 1200);
+    }
+
+    envelopeStage.addEventListener('click', openInvitation);
+    openBtn.addEventListener('click', openInvitation);
+    envelopeStage.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openInvitation();
+      }
+    });
+
+    document.getElementById('music-btn').addEventListener('click', () => WeddingAudio.toggle());
+
+    document.getElementById('fullscreen-btn').addEventListener('click', () => {
+      try {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen?.().catch(() => showToast('Fullscreen unavailable here'));
+        } else {
+          document.exitFullscreen?.().catch(() => {});
+        }
+      } catch (err) {}
+    });
+
+    // Scroll Reveal Cards
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('in-view');
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal-item').forEach(el => revealObs.observe(el));
+
+    // Sticky Bottom Nav Tabs + Scroll-Spy Highlighting
+    const navTabs = document.querySelectorAll('.nav-tab');
+    navTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const el = document.getElementById(tab.dataset.target);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    const sections = ['sec-invitation', 'sec-events', 'sec-venues', 'sec-blessing']
+      .map(id => document.getElementById(id));
+
+    const navObs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navTabs.forEach(t => t.classList.toggle('active', t.dataset.target === entry.target.id));
+        }
+      });
+    }, { rootMargin: '-35% 0px -45% 0px' });
+    sections.forEach(s => s && navObs.observe(s));
+
+    /* =========================================================================
+       4. UTILITIES: COUNTDOWN, .ICS CALENDAR, COPY, QR MODAL, SHARE & KEEPSAKE
+       ========================================================================= */
+    function updateCountdown() {
+      const target = new Date('2026-12-25T14:00:00+05:30').getTime();
+      const diff = Math.max(0, target - Date.now());
+      const days = Math.floor(diff / 86400000);
+      const hours = Math.floor((diff % 86400000) / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const secs = Math.floor((diff % 60000) / 1000);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-4');
+      }, 2400);
+    }
+
+    function copyText(text) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        showToast('Address copied to clipboard');
+      } catch (err) {
+        showToast('Unable to copy address');
+      }
+    }
+
+    function downloadICS(type) {
+      const events = {
+        walima: {
+          title: 'Walima Ceremony — Mohammed Ikram & Lubaba',
+          start: '20261225T083000Z', // 25 Dec 2026, 2:00 PM IST
+          end:   '20261225T113000Z',
+          loc:   'The Ballroom, Eden Greenz, Kamptee Road, Nagpur',
+          desc:  'Walima Ceremony of Mohammed Ikram weds Lubaba after Namaz-e-Jumma (2.00 p.m. Onwards).',
+          file:  'Ikram-Lubaba-Walima.ics'
+        },
+        nikah_bz: {
+          title: 'Nikah Ceremony — Mohammed Baghdad & Zarina',
+          start: '20261225T143000Z', // 25 Dec 2026, 8:00 PM IST
+          end:   '20261225T173000Z',
+          loc:   'Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur',
+          desc:  'Nikah Ceremony of Mohammed Baghdad weds Zarina at 8.00 p.m., followed by Dinner.',
+          file:  'Baghdad-Zarina-Nikah.ics'
+        }
+      };
+
+      const ev = events[type];
+      if (!ev) return;
+
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Sharief Family//Wedding Invitation//EN',
+        'BEGIN:VEVENT',
+        `DTSTART:${ev.start}`,
+        `DTEND:${ev.end}`,
+        `SUMMARY:${ev.title}`,
+        `LOCATION:${ev.loc}`,
+        `DESCRIPTION:${ev.desc}`,
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = ev.file;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast('Calendar invite downloaded');
+    }
+
+    function openQR(name, addr, mapUrl) {
+      document.getElementById('qr-venue-name').textContent = name;
+      document.getElementById('qr-venue-addr').textContent = addr;
+      const img = document.getElementById('qr-modal-img');
+      img.src = `https://api.qrserver.com/v1/create-qr-code/?size=240x240&color=4d2f3a&bgcolor=ffffff&data=${encodeURIComponent(mapUrl)}`;
+      img.onerror = () => { img.src = 'https://placehold.co/240x240/ffffff/4d2f3a?text=MAP+QR'; };
+      document.getElementById('qr-maps-link').href = mapUrl;
+
+      const modal = document.getElementById('qr-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    ['qr-modal', 'keepsake-modal'].forEach(id => {
+      const modal = document.getElementById(id);
+      modal.addEventListener('click', e => {
+        if (e.target === modal) closeModal(id);
+      });
+    });
+
+    document.getElementById('keepsake-btn').addEventListener('click', () => {
+      const modal = document.getElementById('keepsake-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    });
+
+    document.getElementById('share-btn').addEventListener('click', async () => {
+      const shareUrl = window.location.href;
+      const shareText =
+        'Bismillahir Rahmanir Raheem ✨\n\nThe Sharief Family cordially invites you to the Walima Ceremony of Mohammed Ikram & Lubaba and the Nikah Ceremony of Mohammed Baghdad & Zarina on Friday, 25 December 2026 in Nagpur.\n\nTap the link to open your digital invitation:\n' + shareUrl;
+
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: 'Walima & Nikah Invitation — Sharief Family',
+            text: 'The Sharief Family cordially invites you to the Walima of Mohammed Ikram & Lubaba and Nikah of Mohammed Baghdad & Zarina (25 Dec 2026, Nagpur).',
+            url: shareUrl
+          });
+          return;
+        } catch (err) {}
+      }
+      window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
